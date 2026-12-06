@@ -1,21 +1,19 @@
 /* Add CSS Styling */
-.num1,
-.num3,
-.num5 {
+.odd {
     background-color: #ffb6c1;
     font-family: Verdana, DejaVu Sans, sans-serif;
 }
 
-#num2 {
+#even1 {
     color: #0000ff;
     font-size: 36px;
 }
 
-.num3 {
+.odd.mod-font {
     font-size: 24px;
 }
 
-#num4 {
+#even2 {
     background-color: rgb(144, 238, 144);
     font-size: 24px;
     font-weight: bold;
